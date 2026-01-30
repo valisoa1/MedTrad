@@ -1,0 +1,20 @@
+# Node.js
+node_modules/
+
+# Base de données locale
+db.sqlite
+
+# Variables sensibles
+.env
+
+# Flutter
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+
+
+#json
+chatbotmalagasy-jbpf-305035caa428.json
+google-services.json
